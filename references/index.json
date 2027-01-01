@@ -1,0 +1,388 @@
+{
+  "schemaVersion": "3.0.0",
+  "updatedAt": "2027-01-01",
+  "pathBase": "relative to this index",
+  "guides": [
+    {
+      "title": "游戏成瘾性与重玩动机",
+      "file": "../guides/replay.md"
+    },
+    {
+      "title": "实机和玩法原型",
+      "file": "../guides/cases.md"
+    },
+    {
+      "title": "跨项目制作检查单",
+      "file": "../guides/production.md"
+    },
+    {
+      "title": "早期机制参考",
+      "file": "../guides/origins.md"
+    },
+    {
+      "title": "游戏美术选型 · 十种风格与读图测试",
+      "file": "../guides/art-direction.md"
+    },
+    {
+      "title": "Sonniss GDC 音效库 · 下载、许可与实用检索",
+      "file": "../guides/sonniss.md"
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-01",
+      "name": "自定义地图与防守目标 · 螺旋城的灾难",
+      "guide": "../guides/origins.md",
+      "files": [],
+      "urls": [],
+      "kind": "digest"
+    },
+    {
+      "id": "REF-02",
+      "name": "阵营差异与天赋 · 水之 TD",
+      "guide": "../guides/origins.md",
+      "files": [],
+      "urls": [],
+      "kind": "digest"
+    },
+    {
+      "id": "REF-03",
+      "name": "生物阵营成长 · 星际争霸",
+      "guide": "../guides/origins.md",
+      "files": [],
+      "urls": [
+        "https://news.blizzard.com/en-us/article/5740264/game-guide-zerg-basics",
+        "https://news.blizzard.com/en-us/article/5838584/game-guide-zerg-creep"
+      ],
+      "kind": "digest"
+    },
+    {
+      "id": "REF-04",
+      "name": "打击感与光比 · 巨人杀手：暗黑之潮",
+      "guide": "../guides/origins.md",
+      "files": [],
+      "urls": [],
+      "kind": "digest"
+    },
+    {
+      "id": "REF-06",
+      "name": "游戏开发技能库 · 五个常用 SKILL.md",
+      "guide": "../guides/production.md",
+      "files": [],
+      "urls": [
+        "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/skills/genres/tower-defense/SKILL.md",
+        "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/camera-systems/SKILL.md",
+        "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/game-ui-ux/SKILL.md",
+        "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/game-feel/SKILL.md",
+        "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/create-game-assets/SKILL.md"
+      ],
+      "kind": "source"
+    },
+    {
+      "id": "REF-07",
+      "name": "三维特效 · threejs-vfx",
+      "guide": "../guides/production.md",
+      "files": [
+        "notes/ref07-08-vfx-and-fluid.md",
+        "licenses/MIT-threejs-vfx.txt"
+      ],
+      "urls": [
+        "https://github.com/majidmanzarpour/threejs-vfx"
+      ],
+      "kind": "source"
+    },
+    {
+      "id": "REF-08",
+      "name": "流体与雾气 · WebGL-Fluid-Simulation",
+      "guide": "../guides/production.md",
+      "files": [
+        "notes/ref07-08-vfx-and-fluid.md",
+        "licenses/MIT-WebGL-Fluid-Simulation.txt"
+      ],
+      "urls": [
+        "https://github.com/PavelDoGreat/WebGL-Fluid-Simulation"
+      ],
+      "kind": "source"
+    },
+    {
+      "id": "REF-13",
+      "name": "打击反馈、着色器与塔防反单调",
+      "guide": "../guides/production.md",
+      "files": [
+        "notes/ref13-game-feel-and-glsl-shaders.md"
+      ],
+      "urls": [
+        "https://x.com/cfenghub/status/2126910357952471102"
+      ],
+      "kind": "source"
+    },
+    {
+      "id": "REF-14",
+      "name": "AI 辅助 Blender 建模与导出",
+      "guide": "../guides/production.md",
+      "files": [
+        "notes/ref14-blender-ai-3d-rules.md"
+      ],
+      "urls": [
+        "https://x.com/semichenkko/status/2125607927939551327",
+        "https://x.com/0xKense1/status/2118717647357395170",
+        "https://x.com/Nyxera0x/status/2118689860437315679"
+      ],
+      "kind": "source"
+    },
+    {
+      "id": "REF-15",
+      "name": "岩拱、毒藤、毒雾的动作拆解",
+      "guide": "../guides/production.md",
+      "files": [
+        "notes/ref15-earth-poison-vine-vfx.md"
+      ],
+      "urls": [
+        "https://x.com/Jagc49/status/2127373957338943691",
+        "https://x.com/BeyondTheBoxCN/status/2127643870452146335"
+      ],
+      "kind": "source"
+    },
+    {
+      "id": "REF-16",
+      "name": "塔防与肉鸽界面的决策顺序",
+      "guide": "../guides/production.md",
+      "files": [
+        "notes/ref16-td-roguelite-frontend-ux.md"
+      ],
+      "urls": [
+        "https://www.gameuidatabase.com/",
+        "https://teemo.dev/game-design/slay-the-spire/systems/ux-ui-and-accessibility/",
+        "https://teemo.dev/game-design/hades/systems/meta-progression-mirror-of-night/",
+        "https://www.ironhidegames.com/News/Details/522",
+        "https://wiki.hoodedhorse.com/Against_the_Storm/Upgrades",
+        "https://teemo.dev/game-design/nordhold/systems/controls-and-the-build-interface/",
+        "https://thronefall.wiki/gameplay/"
+      ],
+      "kind": "source"
+    },
+    {
+      "id": "REF-17",
+      "name": "程序化特效与着色器目录",
+      "guide": "../guides/production.md",
+      "files": [
+        "notes/ref17-glsl-studies-vfx-catalog.md",
+        "vendor-ref17-glsl-studies/",
+        "vendor-ref17-glsl-studies/studies-index.json",
+        "licenses/MIT-glsl-studies.txt"
+      ],
+      "urls": [
+        "https://github.com/gokayfem/glsl-studies",
+        "https://x.com/Vexo200/status/2127470978121036056",
+        "https://x.com/BeyondTheBoxCN/status/2127930760782815495"
+      ],
+      "kind": "source"
+    },
+    {
+      "id": "REF-18",
+      "name": "诺鸭船长 · 手感、上瘾循环、危险与容错",
+      "guide": "../guides/replay.md",
+      "files": [
+        "notes/ref18-noahduck-game-feel-taxonomy.md"
+      ],
+      "urls": [
+        "https://x.com/noahduck283/status/2127948342420492335"
+      ],
+      "kind": "source"
+    },
+    {
+      "id": "REF-19",
+      "name": "玩法七问、六个特征、八个案例与光照",
+      "guide": "../guides/replay.md",
+      "files": [
+        "notes/ref19-td-core-mechanics-and-lighting-identity.md"
+      ],
+      "urls": [],
+      "kind": "source"
+    },
+    {
+      "id": "REF-20",
+      "name": "Megascans 素材与授权核对记录",
+      "guide": "../guides/production.md",
+      "files": [
+        "notes/ref20-megascans-free-assets.md"
+      ],
+      "urls": [
+        "https://quixel.com/news/update-megascans-are-going-free-again",
+        "https://www.fab.com/cla",
+        "https://cgchannel.com/2026/11/epic-has-made-megascans-free-again-for-good-this-time",
+        "https://dev.epicgames.com/documentation/en-us/fab/licenses-and-pricing-in-fab"
+      ],
+      "kind": "source"
+    },
+    {
+      "id": "REF-21",
+      "name": "游戏成瘾性、心流与重玩动机",
+      "guide": "../guides/replay.md",
+      "files": [],
+      "urls": [
+        "https://selfdeterminationtheory.org/SDT/documents/2006_RyanRigbyPrzybylski_MandE.pdf",
+        "https://spiral.imperial.ac.uk/entities/publication/253c32f5-d124-4a23-88b5-9aaaf114608d",
+        "https://pure.psu.edu/en/publications/no-one-likes-to-lose-the-effect-of-game-difficulty-on-competency-/"
+      ],
+      "kind": "synthesis"
+    },
+    {
+      "id": "REF-22",
+      "name": "两条 B 站实机、四种玩法原型与商业案例",
+      "guide": "../guides/cases.md",
+      "files": [],
+      "urls": [
+        "https://www.bilibili.com/video/BV1FbysziEmW/",
+        "https://www.bilibili.com/video/BV1ziy4zBEVD/",
+        "https://store.steampowered.com/app/646570/",
+        "https://www.gdcvault.com/play/1025731",
+        "https://store.steampowered.com/app/590380/",
+        "https://store.steampowered.com/app/1102190/",
+        "https://store.steampowered.com/app/1018830/",
+        "https://teamfighttactics.leagueoflegends.com/en-us/news/dev/dev-teamfight-tactics-reckoning-learnings/",
+        "https://store.steampowered.com/app/1843760/",
+        "https://eremitegames.com/cycles-reforged-update/",
+        "https://beta.legiontd2.com/manual/",
+        "https://store.steampowered.com/news/posts/?appids=469600&enddate=1752716835&feed=steam_community_announcements",
+        "https://www.gamedeveloper.com/design/mastering-minimalism-and-layering-complexity-with-strategy-game-thronefall",
+        "https://store.steampowered.com/app/644930/",
+        "https://store.steampowered.com/app/1422440/",
+        "https://store.steampowered.com/app/1637320/",
+        "https://store.steampowered.com/app/780310/",
+        "https://store.steampowered.com/app/848480/",
+        "https://store.steampowered.com/app/1272320/",
+        "https://store.steampowered.com/app/1426450/"
+      ],
+      "kind": "synthesis"
+    },
+    {
+      "id": "REF-23",
+      "name": "游戏美术选型 · 十种风格与读图测试",
+      "guide": "../guides/art-direction.md",
+      "files": [],
+      "urls": [
+        "https://x.com/aoteman1can/status/2137980720794517566",
+        "https://pbs.twimg.com/media/HasCq4MbEAE_SWo.jpg?name=orig",
+        "https://pbs.twimg.com/media/HasCnPmbkAAwcBL.jpg?name=orig",
+        "https://pbs.twimg.com/media/HasCc5qbIAEwNQ7.jpg?name=orig",
+        "https://pbs.twimg.com/media/HasCjFaaIAAghLN.jpg?name=orig",
+        "https://pbs.twimg.com/media/HasCvZHaoAE3YEn.jpg?name=orig",
+        "https://pbs.twimg.com/media/HasC0Q7aMAAIS2u.jpg?name=orig",
+        "https://pbs.twimg.com/media/HasC3dzbAAAKi_c.jpg?name=orig",
+        "https://pbs.twimg.com/media/HasC6uvaoAAC0Kv.jpg?name=orig",
+        "https://pbs.twimg.com/media/HasC9MVagAAwqr5.jpg?name=orig",
+        "https://pbs.twimg.com/media/HasDADubgAEIWD2.jpg?name=orig"
+      ],
+      "kind": "digest",
+      "author": "Kian"
+    },
+    {
+      "id": "REF-24",
+      "name": "Sonniss GDC 音效库 · 下载、许可与实用检索",
+      "guide": "../guides/sonniss.md",
+      "files": [],
+      "urls": [
+        "https://x.com/hodu382759/status/2138203209982497094",
+        "https://sonniss.com/gdc-bundle-license/",
+        "https://sonniss.com/gameaudiogdc/",
+        "https://gdc.sonniss.com/"
+      ],
+      "kind": "digest",
+      "author": "Charlie"
+    }
+  ],
+  "notes": [
+    {
+      "file": "notes/ref07-08-vfx-and-fluid.md",
+      "referenceIds": [
+        "REF-07",
+        "REF-08"
+      ],
+      "title": "三维特效与流体"
+    },
+    {
+      "file": "notes/ref13-game-feel-and-glsl-shaders.md",
+      "referenceIds": [
+        "REF-13"
+      ],
+      "title": "打击反馈、着色器与塔防反单调"
+    },
+    {
+      "file": "notes/ref14-blender-ai-3d-rules.md",
+      "referenceIds": [
+        "REF-14"
+      ],
+      "title": "AI 辅助 Blender 建模与导出"
+    },
+    {
+      "file": "notes/ref15-earth-poison-vine-vfx.md",
+      "referenceIds": [
+        "REF-15"
+      ],
+      "title": "岩拱、毒藤、毒雾的动作拆解"
+    },
+    {
+      "file": "notes/ref16-td-roguelite-frontend-ux.md",
+      "referenceIds": [
+        "REF-16"
+      ],
+      "title": "塔防与肉鸽界面的决策顺序"
+    },
+    {
+      "file": "notes/ref17-glsl-studies-vfx-catalog.md",
+      "referenceIds": [
+        "REF-17"
+      ],
+      "title": "程序化特效与着色器目录"
+    },
+    {
+      "file": "notes/ref18-noahduck-game-feel-taxonomy.md",
+      "referenceIds": [
+        "REF-18"
+      ],
+      "title": "诺鸭船长 · 手感、上瘾循环、危险与容错"
+    },
+    {
+      "file": "notes/ref19-td-core-mechanics-and-lighting-identity.md",
+      "referenceIds": [
+        "REF-19"
+      ],
+      "title": "玩法七问、六个特征、八个案例与光照"
+    },
+    {
+      "file": "notes/ref20-megascans-free-assets.md",
+      "referenceIds": [
+        "REF-20"
+      ],
+      "title": "Megascans 素材与授权核对记录"
+    }
+  ],
+  "visualAssets": [],
+  "licenses": [
+    {
+      "referenceId": "REF-07",
+      "spdx": "MIT",
+      "file": "licenses/MIT-threejs-vfx.txt"
+    },
+    {
+      "referenceId": "REF-08",
+      "spdx": "MIT",
+      "file": "licenses/MIT-WebGL-Fluid-Simulation.txt"
+    },
+    {
+      "referenceId": "REF-17",
+      "spdx": "MIT",
+      "file": "licenses/MIT-glsl-studies.txt"
+    }
+  ],
+  "additionalLicenseFiles": [],
+  "unverifiedIds": [
+    "REF-05",
+    "REF-09",
+    "REF-10",
+    "REF-11",
+    "REF-12"
+  ],
+  "archive": []
+}
