@@ -26,6 +26,10 @@
     {
       "title": "Sonniss GDC 音效库 · 下载、许可与实用检索",
       "file": "../guides/sonniss.md"
+    },
+    {
+      "title": "Project PLATEAU · 日本真实城市 3D 数据",
+      "file": "../guides/plateau.md"
     }
   ],
   "references": [
@@ -290,6 +294,23 @@
       ],
       "kind": "digest",
       "author": "Charlie"
+    },
+    {
+      "id": "REF-25",
+      "name": "Project PLATEAU · 日本真实城市 3D 数据",
+      "guide": "../guides/plateau.md",
+      "files": [],
+      "urls": [
+        "https://x.com/kabumaru555/status/2138271387579977777/video/1",
+        "https://www.mlit.go.jp/plateau/start-guide/",
+        "https://front.geospatial.jp/plateau_portal_site/",
+        "https://www.mlit.go.jp/plateau/learning/tpc03-1/",
+        "https://github.com/Project-PLATEAU/PLATEAU-SDK-for-Unity",
+        "https://github.com/Project-PLATEAU/PLATEAU-SDK-for-Unreal",
+        "https://www.mlit.go.jp/plateau/site-policy/"
+      ],
+      "kind": "digest",
+      "author": "国土交通省 Project PLATEAU"
     }
   ],
   "notes": [

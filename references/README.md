@@ -25,6 +25,7 @@
 | REF-22 | [两条 B 站实机、四种玩法原型与商业案例](../guides/cases.md) | 综合整理 · 出处见正文 |
 | REF-23 | [游戏美术选型 · 十种风格与读图测试](../guides/art-direction.md) | [Kian 原帖](https://x.com/aoteman1can/status/2137980720794517566) · 十张原图见正文 |
 | REF-24 | [Sonniss GDC 音效库 · 下载、许可与实用检索](../guides/sonniss.md) | [Charlie 原帖](https://x.com/hodu382759/status/2138203209982497094) · [官方许可](https://sonniss.com/gdc-bundle-license/) |
+| REF-25 | [Project PLATEAU · 日本真实城市 3D 数据](../guides/plateau.md) | [原帖](https://x.com/kabumaru555/status/2138271387579977777/video/1) · [国交省](https://www.mlit.go.jp/plateau/start-guide/) · [数据下载](https://front.geospatial.jp/plateau_portal_site/) |
 
 ## 编号与许可
 

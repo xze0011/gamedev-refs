@@ -22,6 +22,7 @@
 | 镜头、操作、UI、战斗表现、音效 | [通用制作检查单](guides/production.md) | 04、06、13、15、16、18 |
 | 美术风格、色彩与空间层次 | [十张美学图卡与选型练习](guides/art-direction.md) | 23 |
 | 找游戏音效、查商用与 AI 限制 | [Sonniss 官方入口和使用说明](guides/sonniss.md) | 24 |
+| 真实城市、街区原型、地图数据授权 | [PLATEAU 日本城市模型与引擎入口](guides/plateau.md) | 25 |
 | 建模、素材、着色器、性能和许可记录 | [美术和工程](guides/production.md#art) | 07、08、14、17、20 |
 | 查某条原文、源码或技能库 | [完整编号目录](references/README.md) · [机器索引](references/index.json) | 全部 |
 
